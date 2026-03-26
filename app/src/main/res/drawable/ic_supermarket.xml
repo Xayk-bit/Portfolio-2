@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+
+    <!-- Sky -->
+    <path android:fillColor="#E1F5EE" android:pathData="M0,0 H200 V120 H0 Z" />
+    <!-- Ground -->
+    <path android:fillColor="#C0DD97" android:pathData="M0,120 H200 V160 H0 Z" />
+
+    <!-- Building body -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,40 H170 V120 H30 Z" />
+    <!-- Building border (stroke only — use filled thin rect as border simulation) -->
+    <path android:fillColor="#E0DED8" android:pathData="M30,40 H170 V41.5 H30 Z" />
+    <path android:fillColor="#E0DED8" android:pathData="M30,40 H31.5 V120 H30 Z" />
+    <path android:fillColor="#E0DED8" android:pathData="M168.5,40 H170 V120 H168.5 Z" />
+
+    <!-- Awning -->
+    <path android:fillColor="#D85A30" android:pathData="M20,35 H180 V50 H20 Z" />
+    <!-- Awning stripes -->
+    <path android:fillColor="#993C1D" android:pathData="M40,35 L50,50 H45 L35,35 Z" />
+    <path android:fillColor="#993C1D" android:pathData="M70,35 L80,50 H75 L65,35 Z" />
+    <path android:fillColor="#993C1D" android:pathData="M100,35 L110,50 H105 L95,35 Z" />
+    <path android:fillColor="#993C1D" android:pathData="M130,35 L140,50 H135 L125,35 Z" />
+    <path android:fillColor="#993C1D" android:pathData="M160,35 L170,50 H165 L155,35 Z" />
+
+    <!-- Store sign -->
+    <path android:fillColor="#FAECE7" android:pathData="M55,55 H145 V75 H55 Z" />
+    <path android:fillColor="#D85A30" android:pathData="M65,61 H135 V64 H65 Z" />
+    <path android:fillColor="#993C1D" android:pathData="M75,67 H125 V69 H75 Z" />
+
+    <!-- Door -->
+    <path android:fillColor="#9FE1CB" android:pathData="M82,90 H118 V120 H82 Z" />
+    <path android:fillColor="#0F6E56" android:pathData="M82,90 H118 V91.5 H82 Z" />
+    <path android:fillColor="#0F6E56" android:pathData="M82,90 H83.5 V120 H82 Z" />
+    <path android:fillColor="#0F6E56" android:pathData="M116.5,90 H118 V120 H116.5 Z" />
+    <!-- Door handle -->
+    <path android:fillColor="#0F6E56" android:pathData="M109,107 H111 V113 H109 Z" />
+
+    <!-- Left window -->
+    <path android:fillColor="#B5D4F4" android:pathData="M38,80 H72 V112 H38 Z" />
+    <path android:fillColor="#378ADD" android:pathData="M54,80 H56 V112 H54 Z" />
+    <path android:fillColor="#378ADD" android:pathData="M38,95 H72 V97 H38 Z" />
+
+    <!-- Right window -->
+    <path android:fillColor="#B5D4F4" android:pathData="M128,80 H162 V112 H128 Z" />
+    <path android:fillColor="#378ADD" android:pathData="M144,80 H146 V112 H144 Z" />
+    <path android:fillColor="#378ADD" android:pathData="M128,95 H162 V97 H128 Z" />
+
+    <!-- Cart icon (top right) -->
+    <path android:fillColor="#D85A30" android:pathData="M163,36m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path android:fillColor="#D85A30" android:pathData="M171,36m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+</vector>

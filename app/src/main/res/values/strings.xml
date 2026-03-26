@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AkcijeHR</string>
+
+    <string name="search_hint">Pretraži akcije…</string>
+    <string name="all_stores">Sve trgovine</string>
+    <string name="today_active">Danas aktivno</string>
+    <string name="all_deals">Sve akcije</string>
+    <string name="btn_search">Pretraži</string>
+    <string name="btn_clear">Očisti filtar</string>
+
+    <string name="detail_title">Detalji akcije</string>
+    <string name="detail_store_label">Trgovina</string>
+    <string name="detail_category_label">Kategorija</string>
+    <string name="detail_valid_label">Vrijedi do</string>
+    <string name="detail_saving_label">Uštedite</string>
+    <string name="btn_add_to_favorites">Dodaj u favorite</string>
+    <string name="btn_share">Podijeli akciju</string>
+    <string name="added_to_favorites">Dodano u favorite!</string>
+
+    <string name="fragment_search_title">Napredno pretraživanje</string>
+    <string name="hint_min_discount">Min. popust (%)</string>
+    <string name="hint_store_name">Naziv trgovine</string>
+    <string name="btn_apply_filter">Primijeni filtar</string>
+    <string name="btn_reset">Resetiraj</string>
+
+    <string name="dialog_filter_title">Filtar akcija</string>
+    <string name="dialog_ok">U redu</string>
+    <string name="dialog_cancel">Odustani</string>
+    <string name="dialog_filter_message">Odaberi kriterije filtriranja:</string>
+
+    <string name="nav_home">Početna</string>
+    <string name="nav_favorites">Favoriti</string>
+    <string name="nav_map">Karta</string>
+    <string name="nav_profile">Profil</string>
+
+    <string name="empty_no_results">Nema pronađenih akcija</string>
+    <string name="empty_subtitle">Pokušaj s drugačijim pojmom pretrage</string>
+</resources>

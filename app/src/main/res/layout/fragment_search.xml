@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/coral_light">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/fragment_search_title"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/coral_dark"
+        android:layout_marginBottom="12dp" />
+
+    <!-- TextInput za naziv trgovine (unutar Fragmenta) -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilStoreFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        style="@style/Widget.AkcijeHR.TextInputLayout"
+        android:hint="@string/hint_store_name"
+        app:startIconDrawable="@android:drawable/ic_menu_myplaces"
+        app:startIconTint="@color/coral_primary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etStoreFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- TextInput za minimalni popust -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilMinDiscount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        style="@style/Widget.AkcijeHR.TextInputLayout"
+        android:hint="@string/hint_min_discount"
+        app:startIconDrawable="@android:drawable/ic_menu_sort_by_size"
+        app:startIconTint="@color/coral_primary"
+        app:suffixText="%">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etMinDiscount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Gumbi fragmenta -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnApplyFilter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="@string/btn_apply_filter"
+            style="@style/Widget.AkcijeHR.Button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResetFilter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_reset"
+            style="@style/Widget.AkcijeHR.Button.Outlined" />
+    </LinearLayout>
+
+</LinearLayout>

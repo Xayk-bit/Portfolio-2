@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coral_primary">#D85A30</color>
+    <color name="coral_dark">#993C1D</color>
+    <color name="coral_light">#FAECE7</color>
+
+    <color name="background_primary">#FFFFFF</color>
+    <color name="background_secondary">#F5F5F2</color>
+    <color name="background_tertiary">#EEEDE8</color>
+
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B6B65</color>
+    <color name="text_tertiary">#ABABAB</color>
+
+    <color name="border_color">#E0DED8</color>
+
+    <color name="chip_selected_bg">#D85A30</color>
+    <color name="chip_unselected_bg">#FFFFFF</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+    <color name="chip_unselected_text">#6B6B65</color>
+    <color name="chip_selected_stroke">#D85A30</color>
+    <color name="chip_unselected_stroke">#E0DED8</color>
+
+    <color name="konzum_color">#E8002C</color>
+    <color name="lidl_color">#003087</color>
+    <color name="spar_color">#009842</color>
+    <color name="kaufland_color">#E3000B</color>
+    <color name="eurospin_color">#8B6800</color>
+
+    <color name="nav_selected">#D85A30</color>
+    <color name="nav_unselected">#ABABAB</color>
+
+    <color name="discount_bg">#D85A30</color>
+    <color name="discount_text">#FFFFFF</color>
+
+    <color name="success_green">#009842</color>
+    <color name="info_blue">#003087</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

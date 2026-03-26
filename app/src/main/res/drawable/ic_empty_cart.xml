@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Cart body -->
+    <path
+        android:strokeColor="#D85A30"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#FAECE7"
+        android:pathData="M15,20 L28,20 L38,70 L90,70 L100,40 L35,40" />
+
+    <!-- Cart basket lines -->
+    <path
+        android:strokeColor="#993C1D"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M50,40 L53,70 M65,40 L65,70 M80,40 L77,70" />
+
+    <!-- Wheels -->
+    <path
+        android:fillColor="#D85A30"
+        android:pathData="M45,82m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,82m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#D85A30"
+        android:pathData="M80,82m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,82m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Handle -->
+    <path
+        android:strokeColor="#D85A30"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M15,20 L10,10" />
+
+    <!-- % discount badge -->
+    <path
+        android:fillColor="#D85A30"
+        android:pathData="M88,10m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M80,18 L96,2" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,6m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M94,14m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+</vector>
